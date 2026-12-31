@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 98%;
+    --foreground: 240 10% 8%;
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 8%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 8%;
+    --primary: 335 100% 56%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 335 40% 96%;
+    --secondary-foreground: 335 80% 25%;
+    --muted: 335 30% 97%;
+    --muted-foreground: 335 20% 45%;
+    --accent: 335 100% 97%;
+    --accent-foreground: 335 100% 40%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 335 25% 90%;
+    --input: 335 25% 90%;
+    --ring: 335 100% 56%;
+    --radius: 1rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-neutral-50 text-neutral-900 font-sans antialiased selection:bg-brand-500 selection:text-white;
+  }
+}
+
+.pink-gradient-button {
+  background: linear-gradient(135deg, #FF1E82 0%, #FF459B 50%, #E11471 100%);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  box-shadow: 0 8px 30px -4px rgba(255, 30, 130, 0.48), inset 0 1px 2px rgba(255, 255, 255, 0.45);
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.pink-gradient-button:hover {
+  background: linear-gradient(135deg, #FF3393 0%, #FF5EA6 50%, #FF1E82 100%);
+  box-shadow: 0 12px 36px -4px rgba(255, 30, 130, 0.65);
+}

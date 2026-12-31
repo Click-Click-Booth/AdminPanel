@@ -1,0 +1,24 @@
+ALTER TABLE "addons" ENABLE ROW LEVEL SECURITY;--> statement-breakpoint
+ALTER TABLE "admin_users" ENABLE ROW LEVEL SECURITY;--> statement-breakpoint
+ALTER TABLE "audit_logs" ENABLE ROW LEVEL SECURITY;--> statement-breakpoint
+ALTER TABLE "backdrops" ENABLE ROW LEVEL SECURITY;--> statement-breakpoint
+ALTER TABLE "blog_posts" ENABLE ROW LEVEL SECURITY;--> statement-breakpoint
+ALTER TABLE "booking_reservations" ENABLE ROW LEVEL SECURITY;--> statement-breakpoint
+ALTER TABLE "client_galleries" ENABLE ROW LEVEL SECURITY;--> statement-breakpoint
+ALTER TABLE "client_gallery_items" ENABLE ROW LEVEL SECURITY;--> statement-breakpoint
+ALTER TABLE "contact_inquiries" ENABLE ROW LEVEL SECURITY;--> statement-breakpoint
+ALTER TABLE "experiences" ENABLE ROW LEVEL SECURITY;--> statement-breakpoint
+ALTER TABLE "faqs" ENABLE ROW LEVEL SECURITY;--> statement-breakpoint
+ALTER TABLE "gallery_captures" ENABLE ROW LEVEL SECURITY;--> statement-breakpoint
+ALTER TABLE "hero_video_clips" ENABLE ROW LEVEL SECURITY;--> statement-breakpoint
+ALTER TABLE "hourly_rates" ENABLE ROW LEVEL SECURITY;--> statement-breakpoint
+ALTER TABLE "media_assets" ENABLE ROW LEVEL SECURITY;--> statement-breakpoint
+ALTER TABLE "occasion_experiences" ENABLE ROW LEVEL SECURITY;--> statement-breakpoint
+ALTER TABLE "occasions" ENABLE ROW LEVEL SECURITY;--> statement-breakpoint
+ALTER TABLE "page_sections" ENABLE ROW LEVEL SECURITY;--> statement-breakpoint
+ALTER TABLE "partner_brands" ENABLE ROW LEVEL SECURITY;--> statement-breakpoint
+ALTER TABLE "pricing_packages" ENABLE ROW LEVEL SECURITY;--> statement-breakpoint
+ALTER TABLE "service_areas" ENABLE ROW LEVEL SECURITY;--> statement-breakpoint
+ALTER TABLE "site_settings" ENABLE ROW LEVEL SECURITY;--> statement-breakpoint
+ALTER TABLE "testimonials" ENABLE ROW LEVEL SECURITY;--> statement-breakpoint
+ALTER TABLE "tunnel_slides" ENABLE ROW LEVEL SECURITY;
